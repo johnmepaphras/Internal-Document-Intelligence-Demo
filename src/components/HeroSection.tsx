@@ -12,9 +12,11 @@ export const HeroSection = ({ onStartChat }: HeroSectionProps) => {
       {/* Hero Content */}
       <div className="container mx-auto px-4 pt-16 pb-20">
         <div className="text-center mb-16 animate-fade-in">
-          <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-6">
-            Intelligent Document
-            <span className="gradient-primary bg-clip-text text-transparent"> Processing</span>
+          <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-6 leading-tight">
+            Intelligent Document{" "}
+            <span className="bg-gradient-to-r from-primary to-primary-glow bg-clip-text text-transparent">
+              Processing
+            </span>
           </h1>
           <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
             Transform your document workflows with AI-powered analysis, extraction, and summarization. 
