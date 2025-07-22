@@ -64,19 +64,21 @@ const Index = () => {
               </p>
             </div>
             
-            <div className="grid lg:grid-cols-2 gap-12 items-start">
+            <div className="grid lg:grid-cols-2 gap-8 items-stretch max-w-7xl mx-auto">
               {/* File Upload Demo */}
-              <div className="space-y-6">
-                <Card className="p-6">
-                  <h3 className="text-xl font-semibold mb-4">Document Upload & Processing</h3>
-                  <FileUpload onFileUpload={handleFileUpload} />
+              <div className="flex flex-col">
+                <Card className="p-6 h-full flex flex-col">
+                  <h3 className="text-xl font-semibold mb-6 text-center">Document Upload & Processing</h3>
+                  <div className="flex-1">
+                    <FileUpload onFileUpload={handleFileUpload} />
+                  </div>
                 </Card>
               </div>
               
               {/* Chat Preview */}
-              <div className="space-y-6">
-                <Card className="p-6">
-                  <div className="flex items-center justify-between mb-4">
+              <div className="flex flex-col">
+                <Card className="p-6 h-full flex flex-col">
+                  <div className="flex items-center justify-between mb-6">
                     <h3 className="text-xl font-semibold">AI Chat Assistant</h3>
                     <Button
                       onClick={handleStartChat}
@@ -89,10 +91,10 @@ const Index = () => {
                     </Button>
                   </div>
                   
-                  <div className="space-y-4 bg-muted/50 rounded-lg p-4 max-h-96 overflow-y-auto">
+                  <div className="flex-1 space-y-4 bg-muted/50 rounded-lg p-4 min-h-[400px] overflow-y-auto">
                     <div className="flex justify-start">
-                      <div className="bg-chat-ai text-chat-ai-foreground rounded-lg p-3 max-w-[80%]">
-                        <p className="text-sm">
+                      <div className="bg-chat-ai text-chat-ai-foreground rounded-lg p-3 max-w-[85%] shadow-soft">
+                        <p className="text-sm leading-relaxed">
                           Hello! I can help you analyze tax documents, extract invoice data, 
                           summarize audit reports, and review bank statements. What would you like to process today?
                         </p>
@@ -100,16 +102,16 @@ const Index = () => {
                     </div>
                     
                     <div className="flex justify-end">
-                      <div className="bg-chat-user text-chat-user-foreground rounded-lg p-3 max-w-[80%]">
-                        <p className="text-sm">
+                      <div className="bg-chat-user text-chat-user-foreground rounded-lg p-3 max-w-[85%] shadow-soft">
+                        <p className="text-sm leading-relaxed">
                           Can you analyze this tax document and find all deductions?
                         </p>
                       </div>
                     </div>
                     
                     <div className="flex justify-start">
-                      <div className="bg-chat-ai text-chat-ai-foreground rounded-lg p-3 max-w-[80%]">
-                        <p className="text-sm">
+                      <div className="bg-chat-ai text-chat-ai-foreground rounded-lg p-3 max-w-[85%] shadow-soft">
+                        <p className="text-sm leading-relaxed">
                           I've analyzed your tax document and found 12 deductions totaling $8,450. 
                           Here's a breakdown: Business expenses ($3,200), Home office ($1,800), 
                           Professional development ($1,450)...
