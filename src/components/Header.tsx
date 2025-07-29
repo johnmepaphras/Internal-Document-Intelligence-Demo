@@ -15,7 +15,7 @@ export const Header = ({ onToggleChat, showChatToggle = true }: HeaderProps) => 
             <FileText className="w-5 h-5 text-primary-foreground" />
           </div>
           <div>
-            <h1 className="text-xl font-bold text-foreground">KKC AI</h1>
+            <h1 className="text-xl font-bold text-foreground">Slikk AI</h1>
             <p className="text-xs text-muted-foreground">Internal Document Platform</p>
           </div>
         </div>

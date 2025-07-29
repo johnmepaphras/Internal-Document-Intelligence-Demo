@@ -19,7 +19,7 @@ export const HeroSection = ({ onStartChat }: HeroSectionProps) => {
             </span>
           </h1>
           <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
-            Internal document intelligence platform for KKC & Co's audit, finance, and taxation operations. 
+            Internal document intelligence platform for audit, finance, and taxation operations. 
             Streamline client document processing with AI-powered analysis and extraction.
           </p>
           
@@ -47,7 +47,7 @@ export const HeroSection = ({ onStartChat }: HeroSectionProps) => {
             </div>
             <h3 className="text-xl font-semibold mb-3">Client Document Analysis</h3>
             <p className="text-muted-foreground">
-              Process client tax returns, audit documents, and financial statements with 99.5% accuracy for KKC operations.
+              Process client tax returns, audit documents, and financial statements with 99.5% accuracy
             </p>
           </Card>
 
@@ -67,14 +67,14 @@ export const HeroSection = ({ onStartChat }: HeroSectionProps) => {
             </div>
             <h3 className="text-xl font-semibold mb-3">Secure & Confidential</h3>
             <p className="text-muted-foreground">
-              Enterprise-grade security ensuring all client data remains confidential and protected within KKC systems.
+              Enterprise-grade security ensuring all client data remains confidential and protected within your systems.
             </p>
           </Card>
         </div>
 
         {/* Document Types */}
         <div className="text-center">
-          <h2 className="text-3xl font-bold text-foreground mb-8">KKC & Co Document Processing</h2>
+          <h2 className="text-3xl font-bold text-foreground mb-8">Document Processing</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
             {[
               { name: "Client Tax Returns", icon: "📄" },

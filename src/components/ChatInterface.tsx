@@ -45,7 +45,7 @@ export const ChatInterface = () => {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: "1",
-      content: "Hello! I'm KKC AI, your document analysis assistant. Upload a document or ask me about tax documents, audit reports, invoices, or bank statements. How can I help you today?",
+      content: "Hello! I'm Slikk AI, your document analysis assistant. Upload a document or ask me about tax documents, audit reports, invoices, or bank statements. How can I help you today?",
       isUser: false,
       timestamp: new Date(),
     },
