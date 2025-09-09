@@ -33,9 +33,14 @@ export const Header = ({ onToggleChat, showChatToggle = true }: HeaderProps) => 
             </Button>
           )}
           
-          <Button variant="default" size="sm" className="gradient-primary border-0">
-            Get Started
-          </Button>
+          <Button
+              variant="default"
+              size="sm"
+              className="gradient-primary border-0"
+              onClick={() => window.open('https://slikk.ai/contact-us', '_blank')}
+            >
+              Get Started
+            </Button>
         </div>
       </div>
     </header>
