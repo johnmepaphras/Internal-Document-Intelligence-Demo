@@ -2,7 +2,8 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card } from "@/components/ui/card";
-import { Send, FileText, Calculator, Receipt, Building, User, Bot } from "lucide-react";
+import { Send, FileText, Calculator, Receipt, Building, User } from "lucide-react";
+import slikkAiLogo from "@/assets/slikk-ai-logo.png";
 
 interface Message {
   id: string;
@@ -284,8 +285,13 @@ export const ChatInterface = () => {
           >
             <div className={`flex items-start space-x-3 max-w-[80%]`}>
               {!message.isUser && (
-                <div className="w-8 h-8 gradient-primary rounded-full flex items-center justify-center flex-shrink-0">
-                  <Bot className="w-4 h-4 text-primary-foreground" />
+                <div className="flex flex-col items-center flex-shrink-0">
+                  <img 
+                    src={slikkAiLogo} 
+                    alt="Slikk AI" 
+                    className="w-8 h-8 rounded-full object-contain bg-white"
+                  />
+                  <span className="text-[10px] text-muted-foreground mt-1 font-medium">Slikk AI</span>
                 </div>
               )}
               
